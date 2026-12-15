@@ -70,12 +70,12 @@ becomes
 ```
 a = input_int()
 b = input_int()
-_1 = input_int
+_1 = input_int()
 c = _1 + 1
 _2 = b * b
 _3 = 4 * a
 _4 = _3 * c
-_5 = _3 - _4
+_5 = _2 - _4
 print(_5)
 ```
 (using `_i` for variable names  is a suggestion based on the assumption such names are not used in the source program; if you want to completely eliminate the collison risk, you may use names that are not valid variable names such as `%tmp1` or a separate AST node type)

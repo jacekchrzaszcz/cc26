@@ -85,7 +85,7 @@ long input_int() {
     else { puts("input_int failed!\n\n"); return 0; }
 }
 
-void print(long x) {
+void print_int(long x) {
     printf("%ld\n", x);
 }
 ```
