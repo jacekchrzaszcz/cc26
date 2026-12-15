@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1203" height="798" viewBox="0 0 1203 798" role="img" aria-label="the LALR(1) automaton for the same grammar: ten states, each primed state merged into its twin, so state 6 now leads into 4, 5 and 7; in state 2 the item R → L•, # is highlighted: its lookahead is still only #">
+
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #16181d; }
+      .code { fill: #e4e8ee; }
+      .edge { stroke: #8b95a3; }
+      .edge polygon { fill: #8b95a3; stroke: none; }
+      .node rect { fill: #272c34; stroke: #8b95a3; }
+      .node text { fill: #e4e8ee; }
+      .node text.alert { fill: #ff8a80; }
+      .label { fill: #e4e8ee; }
+    }
+  </style>
+  <rect class="bg" x="0" y="0" width="1203" height="798" fill="#ffffff"/>
+  <g class="edge">
+    <line x1="271.6" y1="219.2" x2="420.1" y2="113.1" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="433.0,103.9 426.0,121.4 414.2,104.9" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="342.0" y="155.0" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">S</text>
+  <g class="edge">
+    <line x1="561.0" y1="75.3" x2="723.4" y2="75.3" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="739.2,75.3 723.4,85.5 723.4,65.2" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="650.1" y="65.4" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">#</text>
+  <g class="edge">
+    <line x1="272.5" y1="260.8" x2="376.8" y2="227.3" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="391.9,222.4 379.9,236.9 373.7,217.6" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="326.8" y="232.6" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">R</text>
+  <g class="edge">
+    <line x1="272.8" y1="295.3" x2="362.6" y2="295.3" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="378.4,295.3 362.6,305.5 362.6,285.2" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="325.6" y="285.4" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">L</text>
+  <g class="edge">
+    <line x1="567.6" y1="295.3" x2="670.6" y2="295.3" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="686.4,295.3 670.6,305.5 670.6,285.2" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="627.0" y="285.4" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">=</text>
+  <g class="edge">
+    <line x1="875.6" y1="295.3" x2="978.6" y2="295.3" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="994.4,295.3 978.6,305.5 978.6,285.2" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="935.0" y="285.4" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">R</text>
+  <g class="edge">
+    <line x1="256.3" y1="404.9" x2="310.1" y2="469.5" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="320.3,481.7 302.4,476.0 317.9,463.0" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="301.8" y="439.7" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">*</text>
+  <g class="edge">
+    <line x1="140.3" y1="406.3" x2="131.4" y2="446.7" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="127.9,462.2 121.5,444.5 141.2,448.9" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="151.3" y="445.7" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">a</text>
+  <g class="edge">
+    <path d="M 277.2 610.0 C 220.0 610.0 305.8 695.8 305.8 651.8" fill="none" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="305.8,638.5 315.9,654.4 295.7,654.4" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="252.3" y="671.1" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">*</text>
+  <g class="edge">
+    <line x1="277.4" y1="532.4" x2="237.4" y2="522.4" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="222.0,518.6 239.8,512.6 234.9,532.3" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="245.4" y="550.3" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">a</text>
+  <g class="edge">
+    <line x1="385.0" y1="638.5" x2="385.0" y2="699.2" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="385.0,715.0 374.9,699.2 395.1,699.2" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="402.6" y="684.5" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">R</text>
+  <g class="edge">
+    <line x1="475.4" y1="636.2" x2="558.8" y2="707.1" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="570.9,717.3 552.2,714.8 565.3,699.4" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="534.5" y="671.1" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">L</text>
+  <g class="edge">
+    <line x1="687.5" y1="357.7" x2="504.9" y2="479.4" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="491.7,488.2 499.3,471.0 510.5,487.9" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="599.4" y="445.3" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">*</text>
+  <g class="edge">
+    <line x1="686.7" y1="323.6" x2="225.0" y2="462.2" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="209.8,466.7 222.1,452.5 227.9,471.8" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="453.3" y="419.7" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">a</text>
+  <g class="edge">
+    <line x1="750.3" y1="374.1" x2="622.8" y2="700.7" stroke="#7d7d7d" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="617.1,715.5 613.4,697.0 632.2,704.4" fill="#7d7d7d"/>
+  </g>
+  <text class="label" x="700.1" y="558.9" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" font-weight="bold" fill="#1c1f24">L</text>
+  <g class="node">
+    <rect x="63.8" y="190.8" width="202.4" height="209.0" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="79.2" y="223.2" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">Z → •S#, #</text>
+    <text x="79.2" y="255.1" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">S → •R, #</text>
+    <text x="79.2" y="287.0" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">S → •L=R, #</text>
+    <text x="79.2" y="318.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">R → •L, #</text>
+    <text x="79.2" y="350.8" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → •a, #, =</text>
+    <text x="79.2" y="382.7" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → •*R, #, =</text>
+  </g>
+  <text class="label" x="63.8" y="183.1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">0</text>
+  <g class="node">
+    <rect x="391.6" y="50.6" width="162.8" height="49.5" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="407.0" y="82.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">Z → S•#, #</text>
+  </g>
+  <text class="label" x="391.6" y="42.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">1</text>
+  <g class="node">
+    <rect x="745.8" y="50.6" width="70.4" height="49.5" rx="24.8" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="781.0" y="82.9" text-anchor="middle" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">Acc</text>
+  </g>
+  <g class="node">
+    <rect x="398.2" y="171.6" width="149.6" height="49.5" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="413.6" y="203.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">S → R•, #</text>
+  </g>
+  <text class="label" x="398.2" y="163.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">3</text>
+  <g class="node">
+    <rect x="385.0" y="254.6" width="176.0" height="81.4" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="400.4" y="287.0" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">S → L•=R, #</text>
+    <text class="alert" font-weight="bold" x="400.4" y="318.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#b3261e" xml:space="preserve">R → L•, #</text>
+  </g>
+  <text class="label" x="385.0" y="246.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">2</text>
+  <g class="node">
+    <rect x="693.0" y="222.7" width="176.0" height="145.2" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="708.4" y="255.1" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">S → L=•R, #</text>
+    <text x="708.4" y="287.0" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">R → •L, #</text>
+    <text x="708.4" y="318.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → •a, #</text>
+    <text x="708.4" y="350.8" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → •*R, #</text>
+  </g>
+  <text class="label" x="693.0" y="215.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">6</text>
+  <g class="node">
+    <rect x="1001.0" y="270.6" width="176.0" height="49.5" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="1016.4" y="302.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">S → L=R•, #</text>
+  </g>
+  <text class="label" x="1001.0" y="262.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">9</text>
+  <g class="node">
+    <rect x="283.8" y="486.7" width="202.4" height="145.2" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="299.2" y="519.1" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → *•R, #, =</text>
+    <text x="299.2" y="551.0" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">R → •L, #, =</text>
+    <text x="299.2" y="582.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → •a, #, =</text>
+    <text x="299.2" y="614.8" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → •*R, #, =</text>
+  </g>
+  <text class="label" x="283.8" y="479.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">4</text>
+  <g class="node">
+    <rect x="26.4" y="468.6" width="189.2" height="49.5" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="41.8" y="500.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → a•, #, =</text>
+  </g>
+  <text class="label" x="26.4" y="460.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">5</text>
+  <g class="node">
+    <rect x="510.4" y="721.6" width="189.2" height="49.5" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="525.8" y="753.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">R → L•, #, =</text>
+  </g>
+  <text class="label" x="510.4" y="713.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">7</text>
+  <g class="node">
+    <rect x="283.8" y="721.6" width="202.4" height="49.5" rx="4.4" fill="#f0f0f0" stroke="#7d7d7d" stroke-width="2"/>
+    <text x="299.2" y="753.9" text-anchor="start" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace" font-size="22.0" fill="#1c1f24" xml:space="preserve">L → *R•, #, =</text>
+  </g>
+  <text class="label" x="283.8" y="713.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.6" fill="#1c1f24">8</text>
+</svg>
